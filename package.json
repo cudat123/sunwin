@@ -1,0 +1,17 @@
+{
+  "name": "sunwin-websocket-api",
+  "version": "1.0.0",
+  "description": "Sun.Win TaiXiu WebSocket Data Stream API",
+  "main": "sunwin.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node sunwin.js",
+    "dev": "node sunwin.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "network": "^0.4.1",
+    "ws": "^8.17.0"
+  }
+}
